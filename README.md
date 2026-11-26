@@ -15,7 +15,11 @@ I founded **MAX Research Collective**, a research and development practice build
 | [MARA](https://github.com/newellnarco/MARA-Showcase) | Medical Agentic Resident Assistant: MAX built for hospitals and clinics. It proposes labelled insights with evidence; a clinician accepts, edits or rejects | Published design and interactive demo |
 | [M.U/T.H/E.R](https://github.com/newellnarco/MUTHER-Showcase) | Model Unification / Tool Harness / Execution Runtime: a Windows desktop app that tracks AI usage costs, runs CI on local runners and builds installers locally | In daily use, in active development |
 
-Also public: [EngTeam Wallkit & Blueprint](https://github.com/newellnarco/EngTeam-Wallkit-BluePrint), a kit that stands up an engineering organization as AI-agent roles to find which seats still need a human.
+Also public:
+
+- [EngTeam Wallkit & Blueprint](https://github.com/newellnarco/EngTeam-Wallkit-BluePrint), a kit that stands up an engineering organization as AI-agent roles to find which seats still need a human.
+- [FeedHacker](https://github.com/newellnarco/Feedhacker), a Chrome extension that mutes AI slop, promoted posts and other noise in the LinkedIn feed. [Install it from the Chrome Web Store](https://chromewebstore.google.com/detail/feedhacker/kccajfoghkplakndamlohpepopdpelkb).
+- [Neuroster](https://github.com/newellnarco/neuroster-), a web-hosted colony-building game where the workers are hamsters.
 
 ## Writing
 
