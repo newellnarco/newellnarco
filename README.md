@@ -13,6 +13,7 @@ I founded **MAX Research Collective**, a research and development practice build
 | [MAX3](https://github.com/newellnarco/MAX3-Showcase) | Local-first AI platform: Python/FastAPI and React/TypeScript, 40+ data-source integrations, a healthcare knowledge graph across six clinical terminologies, 2,500+ automated tests gated in CI | Built, now frozen |
 | [MAX4](https://github.com/newellnarco/MAX4-Showcase) | Native Windows desktop edition in Rust and Tauri 2 with a Preact interface; runs its own Ollama model, DuckDB and Qdrant fully offline | In active development |
 | [MARA](https://github.com/newellnarco/MARA-Showcase) | Medical Agentic Resident Assistant: MAX built for hospitals and clinics. It proposes labelled insights with evidence; a clinician accepts, edits or rejects | Published design and interactive demo |
+| [M.U/T.H/E.R](https://github.com/newellnarco/MUTHER-Showcase) | Model Unification / Tool Harness / Execution Runtime: a Windows desktop app that tracks AI usage costs, runs CI on local runners and builds installers locally | In daily use, in active development |
 
 Also public: [EngTeam Wallkit & Blueprint](https://github.com/newellnarco/EngTeam-Wallkit-BluePrint), a kit that stands up an engineering organization as AI-agent roles to find which seats still need a human.
 
