@@ -14,6 +14,7 @@ I founded **MAX Research Collective**, a research and development practice build
 | [MAX4](https://github.com/newellnarco/MAX4-Showcase) | Native Windows desktop edition in Rust and Tauri 2 with a Preact interface; runs its own Ollama model, DuckDB and Qdrant fully offline | In active development |
 | [MARA](https://github.com/newellnarco/MARA-Showcase) | Medical Agentic Resident Assistant: MAX built for hospitals and clinics. It proposes labelled insights with evidence; a clinician accepts, edits or rejects | Published design and interactive demo |
 | [M.U/T.H/E.R](https://github.com/newellnarco/MUTHER-Showcase) | Model Unification / Tool Harness / Execution Runtime: a Windows desktop app that tracks AI usage costs, runs CI on local runners and builds installers locally | In daily use, in active development |
+| [REEF](https://github.com/newellnarco/REEF-Showcase) | Local-first network visibility and gateway defense: corroborated findings in plain language, and every change at the OPNsense gateway approved with a PIN, backed up and reversible | In daily use, in active development |
 
 Also public:
 
