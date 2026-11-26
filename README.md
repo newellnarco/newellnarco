@@ -2,7 +2,7 @@
 
 Engineering leader with 25+ years in regulated healthcare technology. I lead engineering organizations (directors, managers and 100+ engineers across four countries) and I still build: my current work is local-first agentic AI where the data stays with its owner and a person makes every decision that matters.
 
-[maxresearchcollective.com](https://www.maxresearchcollective.com) · [LinkedIn](https://www.linkedin.com/in/jnewell) · Portland, OR
+[maxresearchcollective.com](https://www.maxresearchcollective.com) · [info@maxresearchcollective.com](mailto:info@maxresearchcollective.com) · Portland, OR
 
 ## What I'm building
 
